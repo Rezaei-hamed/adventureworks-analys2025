@@ -16,5 +16,3 @@ INNER JOIN Production.Product p ON psc.ProductSubcategoryID = p.ProductSubcatego
 GROUP BY pc.Name
 ORDER BY ProductCount DESC
 
-
-
